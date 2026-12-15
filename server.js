@@ -56,6 +56,8 @@ app.use('/shared', express.static(path.join(__dirname, 'shared')));
 // keep them for good and never ask again; everything else is checked on each visit, as before.)
 app.use('/next/assets', express.static(path.join(__dirname, 'client', 'dist', 'assets'), { immutable: true, maxAge: '365d' }));
 app.use('/next', express.static(path.join(__dirname, 'client', 'dist')));
+// The players' wiki (14 Dec): static pages that draw on the game's art at /next/art and /next/textures.
+app.use('/wiki', express.static(path.join(__dirname, 'wiki')));
 
 app.get('/', (req, res) => {
     const query = req.originalUrl.indexOf('?');

@@ -33,6 +33,12 @@ day they happen, with what's been built marked as it lands.
    **Done 24 Nov (the user's): furthest reached, crawls won and a nemesis.** Still open, if wanted: the Graveyard, a
    weekly board and the other ideas.
 
+### Beaten portraits (27 Nov)
+1. **How to give beaten opponents a Street Fighter style beaten-up face on the result screens?** Three ways in
+   `docs/beaten-portraits-brainstorm.md` (paint a beaten bust each, effects on the current ones, or both), with a prompt.
+   Claude's pick: both, the paintings arriving one at a time. Also open: on the run-over screen too; a smug face for whoever
+   ends your run.
+
 ### Going live (live since 20 Nov)
 1. **Not yet tried:** an iPhone (sound starting, the screen's height, the 3D table); a save replayed after a
    server restart; whether the leaderboard and the JUGS league survive a deploy (the live site and the test site share

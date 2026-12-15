@@ -4703,3 +4703,7 @@ body.thom-peeking footer .player:not(.me) { display: none; } /* (gone, not just 
 .leaderboard li:has(.legend) { align-items: center; min-width: 0; }
 .leaderboard ol:has(.legend) { grid-template-columns: minmax(0, 1fr); }
 .leaderboard .redacted { background: #1b130c; color: #e8d9b8; padding: 0 0.3em; letter-spacing: 0.04em; font-family: ui-monospace, monospace; font-size: 0.95em; }
+
+/* The players' wiki links (14 Dec): links dressed as the buttons beside them. */
+.game-menu a.menu-row { text-decoration: none; box-sizing: border-box; }
+.options-sheet a.wiki-link { display: block; text-align: center; text-decoration: none; }
