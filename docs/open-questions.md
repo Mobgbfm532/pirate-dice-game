@@ -120,6 +120,11 @@ all fifty effects and the film's three clips; pictures 2.4 MB; code 0.4 MB).
   talking), and two free services awake all month would pass the 750 free hours they share.
 
 ## Settled
+- 15 Dec: **the players' wiki** (the user's, 14 Dec): built at `/wiki`, inside the game, with click-to-reveal spoilers (the user's
+  picks). Then, the user's: no price mechanics, no vendors' lines, nothing personal about the opponents; a page on keepsakes
+  that work together; the "Ways to play" and "The game and your device" sections taken out; the pictures centred.
+- 15 Dec: **Bren's Compass is offered only aboard the Salty Swallow** (the user's), even though every other keepsake is on
+  offer from the start (`onlyFrom` in server.js; a test).
 - 23 Nov: **players' feedback, built (the user's list):** (a tap on a back-shelf keepsake for its full description was built and
   taken out the same day, the user's; Thom's scene has a 👁 Items button instead, to see your strip); a warning before anything is replaced ("Leave X behind for Y? It's gone for good.",
   with the Potion Belt's Thonic named), and you pick what goes: keepsakes on Thom's shelf and a boss's drop, Thonics and
