@@ -92,7 +92,7 @@
             id: 'thief', title: 'The thief', aka: 'pickpocket stop thief',
             summary: 'A hand in your purse. Roll a 4 or more to spot them.',
             img: bust('pickpocket.webp'),
-            facts: [['Where', 'Ashore, between fights'], ['How often', 'About 1 walk in 4'], ['Never', 'Before Danhausen is beaten; aboard'], ['At most', 'Twice in a place'], ['Catch', 'Roll 4, 5 or 6']],
+            facts: [['Where', 'Ashore, between fights'], ['Catch', 'Roll 4, 5 or 6']],
             body: `<p>The thief is making off with half your purse. Roll one die: a 4, 5 or 6 and you spot them and keep your gold; anything lower and they slip away with it.</p>
 <div class="note"><strong>Tip:</strong> a big purse is a big target. Spend gold you don't need before the walk, and remember that interest rewards saving: it's a balance.</div>`,
             related: ['gold', 'between-fights']
@@ -101,7 +101,7 @@
             id: 'hooded-stranger', title: 'The Hooded Stranger', aka: 'stranger',
             summary: 'A keepsake, paid for with a heart.',
             img: bust('stranger.webp'),
-            facts: [['Where', 'Ashore, between fights'], ['How often', '1 walk in 5 (when no thief)'], ['Offers', 'One of two keepsakes'], ['Price', 'The next fight on 2 hearts']],
+            facts: [['Where', 'Ashore, between fights'], ['Offers', 'One of two keepsakes'], ['Price', 'The next fight on 2 hearts']],
             body: `<p>The Stranger shows you two keepsakes you don't have. Take one and you start your next fight a heart short, or turn him down. He doesn't come when your pockets are full.</p>
 <p>A [[ladys-favour]] makes up the lost heart. A free [[shield-of-fuckery]] is worth a heart in one fight.</p>`,
             related: ['keepsakes-guide']
@@ -110,7 +110,7 @@
             id: 'darren', title: 'Darren Snakehands', aka: 'barman snakes',
             summary: 'The Ghoul and Gourd\'s barman. A roll of the die: a smashed Thonic, a free one, or a free one and gold.',
             img: bust('darren.webp'),
-            facts: [['Where', '[[ghoul-and-gourd]]'], ['How often', 'About 15% of walks with no thief or stranger']],
+            facts: [['Where', '[[ghoul-and-gourd]]']],
             body: `<p>Darren's snake-arms knock into you. Roll one die:</p>
 <table><tr><th>Roll</th><th>What happens</th></tr>
 <tr><td>{{dice:1}} {{dice:2}}</td><td>A Thonic on your shelf smashes. (An empty shelf: you pay 2 for the glass.)</td></tr>
@@ -122,7 +122,7 @@
             id: 'cult-of-kram', title: 'The Cult of Kram', spoiler: 'portal', aka: 'kram',
             summary: 'Swear fealty to Kram, and no 1s for two fights.',
             img: bust('kram.webp'),
-            facts: [['Where', '[[yawning-portal]]'], ['How often', 'About 15% of walks with no thief or stranger'], ['Offer', '[[sworn-to-kram]]']],
+            facts: [['Where', '[[yawning-portal]]'], ['Offer', '[[sworn-to-kram]]']],
             body: `<p>Two hooded cultists step out of the crowd. Swear fealty (it's free) and your dice never land on 1 for your next two fights. Or refuse.</p>
 <p>Kram's sign turns up again, much later.</p>`,
             related: ['sworn-to-kram', 'klarg']

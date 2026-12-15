@@ -151,9 +151,9 @@ window.WIKI = (window.WIKI || []).concat([
 <h2>2. Perhaps an event</h2>
 <p>As you walk across the room, something may find you first:</p>
 <ul>
-<li>About 1 walk in 4: [[thief|a thief]] goes for your purse (never before Danhausen is beaten, at most twice in a place).</li>
-<li>Otherwise, 1 in 5: [[hooded-stranger|the Hooded Stranger]] offers a keepsake for a heart.</li>
-<li>Otherwise, now and then, the place's own: [[darren|Darren Snakehands]] at the Ghoul and Gourd, [[cult-of-kram|the Cult of Kram]] at the Yawning Portal.</li>
+<li>[[thief|A thief]] goes for your purse.</li>
+<li>[[hooded-stranger|The Hooded Stranger]] offers a keepsake for a heart.</li>
+<li>The place's own: [[darren|Darren Snakehands]] at the Ghoul and Gourd, [[cult-of-kram|the Cult of Kram]] at the Yawning Portal.</li>
 </ul>
 <p>Aboard the Salty Swallow there are no events: straight to the spots.</p>
 <h2>3. Make your choice</h2>

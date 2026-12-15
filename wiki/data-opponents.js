@@ -17,7 +17,7 @@
 <h2>The fights</h2>
 <p>Everyone here plays simply: they keep what most people would keep. That makes this the place to learn, and to build up gold and hearts' worth of keepsakes before the tougher rooms.</p>
 <h2>Between fights</h2>
-<p>Thom's cart, the Lady's shrine, the [[hot-tub|Wild Magic Hot Tub]] (found only here) and Johnny Elf Bar. Darren Snakehands, the barman, is this tavern's own event. No thief strikes until Danhausen is beaten, giving you time to build up a purse.</p>
+<p>Thom's cart, the Lady's shrine, the [[hot-tub|Wild Magic Hot Tub]] (found only here) and Johnny Elf Bar. Darren Snakehands, the barman, is this tavern's own event.</p>
 <h2>Leaving</h2>
 <p>Beat [[martha]] and an invitation arrives by flying snake: as champion of the Ghoul and Gourd you may go on to the Yawning Portal. She also offers you her own Elf Bar, [[mystery-flavour]].</p>
 {{img:art/ghoul-gourd-outside.webp|Outside the Ghoul and Gourd at dusk.}}`,
@@ -91,8 +91,7 @@
 <p>Danhausen's [[you-are-cursed|curse]] turns the game upside down: for the round, the <strong>lowest valid score wins</strong>. He curses the fight's first two rounds. You still need your 2 and 4; dust still loses.</p>
 <h2>How to beat him</h2>
 <ul><li>In a cursed round, keep 1s, not 6s. A 2 and 4 with four 1s is a [[perfect-4]], which wins and heals.</li>
-<li>Don't forget to switch back when the curse lifts in round 3.</li>
-<li>The thief can strike from the walk after this fight on: spend or protect your gold.</li></ul>`,
+<li>Don't forget to switch back when the curse lifts in round 3.</li></ul>`,
             related: ['you-are-cursed', 'perfect-4', 'martha']
         }),
         opp({
