@@ -161,7 +161,7 @@ a.redacted { text-decoration: none; background: #120c08; border: 1px dashed #5c4
 }
 .infobox h2 { margin: 0 0 8px; padding: 0; border: 0; font: 700 1.2rem var(--title); color: var(--brass-hi); text-align: center; }
 .infobox-img { border-radius: 10px; overflow: hidden; display: grid; place-items: center; background: radial-gradient(ellipse at 50% 30%, #7a5330, #2a1a10 70%); }
-.infobox-img img { display: block; width: 100%; height: auto; }
+.infobox-img img { display: block; width: 100%; height: auto; margin: 0 auto; }
 .infobox-img.bust { padding-top: 6px; }
 .infobox-img.bust img { max-height: 340px; width: auto; }
 .infobox-img.icon { padding: 18px; }
@@ -176,16 +176,17 @@ a.redacted { text-decoration: none; background: #120c08; border: 1px dashed #5c4
 .facts tr:first-child td { border-top: 0; }
 
 /* Figures */
-.fig { margin: 12px 0 16px; border-radius: 12px; overflow: hidden; background: #1d130c; border: 2px solid var(--brass-lo); }
-.fig img { display: block; width: 100%; height: auto; }
+.fig { margin: 12px auto 16px; text-align: center; border-radius: 12px; overflow: hidden; background: #1d130c; border: 2px solid var(--brass-lo); }
+.fig img { display: block; width: 100%; height: auto; margin: 0 auto; }
 .fig.bust, .fig.icon { background: radial-gradient(ellipse at 50% 30%, #7a5330, #2a1a10 70%); text-align: center; }
 .fig.bust img { max-height: 380px; width: auto; margin: 0 auto; }
 .fig.icon img { width: 140px; margin: 14px auto; }
 .fig.ability img { max-height: 420px; width: auto; margin: 0 auto; }
-.fig figcaption { padding: 8px 12px; color: #e4d1ab; font-size: 0.9rem; font-style: italic; background: #1d130c; }
+.fig figcaption { padding: 8px 12px; text-align: center; color: #e4d1ab; font-size: 0.9rem; font-style: italic; background: #1d130c; }
 .fig figcaption a { color: var(--brass-hi); }
-.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
-.gallery .fig { margin: 0; }
+.gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.gallery .fig { margin: 0; flex: 0 1 calc(50% - 6px); min-width: 220px; }
+.gallery .fig:only-child { flex-basis: 100%; }
 .gallery .fig.bust img { max-height: 260px; }
 
 /* Dice */
@@ -212,7 +213,7 @@ a.redacted { text-decoration: none; background: #120c08; border: 1px dashed #5c4
 .sheet-face { aspect-ratio: 1; border-radius: 16%; background-size: 300% 200%; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(0, 0, 0, 0.2); }
 .sheet-face.sea { background-size: 600% 100%; }
 .dice-sheet .caption { font-size: 0.85rem; color: #cdb894; text-align: center; margin: 6px 0 0; font-style: italic; }
-.entry .dice-sheet { max-width: 420px; }
+.entry .dice-sheet { max-width: 420px; margin-left: auto; margin-right: auto; }
 .entry .dice-sheet .caption { color: var(--ink-soft); }
 .legend-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 6px 0 10px; }
 
@@ -255,7 +256,7 @@ a.redacted { text-decoration: none; background: #120c08; border: 1px dashed #5c4
     .cards { grid-template-columns: 1fr; }
     .cat-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
     .cat-tile { min-height: 104px; padding: 10px; }
-    .gallery { grid-template-columns: repeat(2, 1fr); }
+    .gallery .fig { min-width: 0; }
     .die { width: 26px; height: 26px; padding: 3px; }
     .die i { width: 5px; height: 5px; }
     .die.d1 i { width: 8px; height: 8px; }
