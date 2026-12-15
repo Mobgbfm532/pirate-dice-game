@@ -3536,12 +3536,18 @@ test("with five keepsakes, a boss's means leaving one behind; Thom's back shelf 
     assert.equal(run.purse, 200 - Math.ceil(BALANCE.keepsakePrices.gamblersCharm * BALANCE.placePrice.yawningPortal)); // (after Martha: the Portal's prices)
 });
 
-test('every keepsake is on offer from the start (24 Nov); with keepsakesFromStart off, the Shield waits for the Portal', async () => {
+test('every keepsake but Bren\'s Compass is on offer from the start (24 Nov); with keepsakesFromStart off, the Shield waits for the Portal', async () => {
     const { room } = await betweenFights('Places', { stage: 'choose', spots: [] }, 500);
     const offered = () => new Set(Array.from({ length: 300 }, () => server.strangerOffer(room).offers.map(k => k.id)).flat());
     room.tavernRun.encounterIndex = fightOf('frak');
     let ids = offered();
-    for (const id of ['bentCopper', 'loadedDie', 'gildedDie', 'brensCompass', 'misersPurse']) assert.ok(ids.has(id), id + ' at the Ghoul and Gourd');
+    for (const id of ['bentCopper', 'loadedDie', 'gildedDie', 'misersPurse']) assert.ok(ids.has(id), id + ' at the Ghoul and Gourd');
+    assert.ok(!ids.has('brensCompass'), 'the Compass only aboard (15 Dec)');
+    room.tavernRun.encounterIndex = fightOf('vaelin');
+    assert.ok(!offered().has('brensCompass'), 'not at the Portal either');
+    room.tavernRun.encounterIndex = fightOf('rokr');
+    assert.ok(offered().has('brensCompass'), 'aboard');
+    room.tavernRun.encounterIndex = fightOf('frak');
     BALANCE.keepsakesFromStart = false;
     try {
         ids = offered();

@@ -61,6 +61,7 @@ on to the spots), `chooseSpot`, `buyKeepsake(id)` (Thom's back shelf), `shrinePi
 | `test/` | `node --test`: rules and strategy unit tests, end-to-end server tests with socket.io-client; `dev-server.js` (not a test) for browser checks; `shots.mjs`, `shots-base.mjs`, `compare.mjs` (not tests): before/after screenshots; `film-shots.mjs` (not a test): the intro film's stills. `shots-base.mjs` serves a commit (default HEAD) frozen on :5174 (launch entry `shots-base`), so "before" can be shot while the working copy changes; `shots.mjs` shoots silently in headless Chrome (`node test/shots.mjs previews/x/before client=http://localhost:5174/next/ look=next fight=1 roll=1`; seeds the throw, waits for the table to settle); `compare.mjs previews/x` makes side-by-sides and change numbers. Needs the dev test server running. |
 | `art/` | Untouched AI originals. `client/scripts/process-art.mjs` (`npm --prefix client run art`) makes game files in `client/public/{art,textures}`. |
 | `docs/art-direction.md` | Style, palette, asset list + status, prompt pack. |
+| `wiki/` | The players' wiki (14 Dec, the user's), served at **`/wiki`**: plain static pages, no build. `wiki.js` routes by hash (`#/frak`), searches and hides spoilers; the entries are data in `data-rules.js`, `data-crawl.js`, `data-opponents.js`, `data-items.js`, `data-world.js` (`[[id]]` links, `{{dice:2k,4k,6}}` drawn dice, `{{sheet:frak}}` a dice set). Images come from the built game at `/next/art` and `/next/textures`. Spoilers (the user's pick): an entry with `spoiler: 'portal' \| 'ship' \| 'finale'` is "[Redacted]" until the reader reveals it (`localStorage.wikiReveal`); keep spoiler names out of unhidden pages' plain text (use a `[[link]]`, which reads [Redacted]). Linked from the start screen (the intro line; a phone's Options) and the in-game ☰ menu. **When a rule, price, opponent or item changes, update its wiki entry too.** |
 | `shared/balance.js` | The Tavern Crawl's numbers: hearts, opponents' lives, gold, Thonic prices, events. |
 | `balance/` | Balance simulator (`sim.js`), its check against the server, experiments, findings (`README.md`). |
 
@@ -1067,7 +1068,7 @@ https://claude.ai/code/artifact/62ce683b-44ba-43a1-b71b-9dbe3b33d094
 
   **Since 30 Oct (the user's calls):** at most `maxKeepsakes` (5) carried (`pocketsFull`: since 17 Nov, the user's, Thom's back shelf still sells, as a swap: "Swap · 12 gold", then which of yours to leave behind, `buyKeepsake(id, giveUp)`, `.swap-pick`; the Stranger stays away); the Shield and the Loaded Die are only
   offered from the Yawning Portal on (`from` on each keepsake, `unownedKeepsakes`; **since 24 Nov, the user's, every keepsake is on
-  offer from the start**, `BALANCE.keepsakesFromStart`, the `from` places kept); a boss's keepsake
+  offer from the start**, `BALANCE.keepsakesFromStart`, the `from` places kept; but for Bren's Compass, aboard only, `onlyFrom`, 15 Dec, the user's); a boss's keepsake
   is no longer automatic: the invitation offers it to take or leave (`claimDrop`, `interlude.claim`
   'open'/'took'/'refused', `run.refusedDrops` saved with the run), and with full pockets taking
   it means choosing one of yours to leave behind. The three new ones have the user's paintings (`art/keepsake-<id>.jpg`, same folder); prices are first guesses, not yet simulated.

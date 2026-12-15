@@ -56,6 +56,8 @@ app.use('/shared', express.static(path.join(__dirname, 'shared')));
 // keep them for good and never ask again; everything else is checked on each visit, as before.)
 app.use('/next/assets', express.static(path.join(__dirname, 'client', 'dist', 'assets'), { immutable: true, maxAge: '365d' }));
 app.use('/next', express.static(path.join(__dirname, 'client', 'dist')));
+// The players' wiki (14 Dec): static pages that draw on the game's art at /next/art and /next/textures.
+app.use('/wiki', express.static(path.join(__dirname, 'wiki')));
 
 app.get('/', (req, res) => {
     const query = req.originalUrl.indexOf('?');
@@ -516,7 +518,9 @@ const TAVERN_KEEPSAKES = [
         id: 'brensCompass',
         name: "Bren's Compass",
         text: 'Once a fight, when the sea die brings rough weather, it is rolled again.',
-        from: 'saltySwallow'
+        from: 'saltySwallow',
+        // Only aboard, even with every other keepsake on offer from the start (15 Dec, the user's).
+        onlyFrom: true
     }
 ];
 const KEEPSAKE_NUMBERS = BALANCE.keepsakes;
@@ -2869,13 +2873,13 @@ function shuffled(list) {
 }
 
 // Keepsakes you don't have that are offered where the run is now (some only from a later place on; since 24 Nov,
-// the user's, every one from the start: BALANCE.keepsakesFromStart, the `from` places kept for if that changes back).
+// the user's, every one from the start: BALANCE.keepsakesFromStart, the `from` places kept for if that changes back;
+// a keepsake with `onlyFrom`, Bren's Compass, waits for its place even so: 15 Dec, the user's).
 function unownedKeepsakes(room) {
     let owned = new Set(room.tavernRun.keepsakes.map(k => k.id));
-    if (BALANCE.keepsakesFromStart) return TAVERN_KEEPSAKES.filter(k => !owned.has(k.id));
     let order = Object.keys(PLACES);
     let here = order.indexOf(TAVERN_ENCOUNTERS[Math.min(room.tavernRun.encounterIndex, TAVERN_ENCOUNTERS.length - 1)].place);
-    return TAVERN_KEEPSAKES.filter(k => !owned.has(k.id) && (!k.from || order.indexOf(k.from) <= here));
+    return TAVERN_KEEPSAKES.filter(k => !owned.has(k.id) && (!k.from || (BALANCE.keepsakesFromStart && !k.onlyFrom) || order.indexOf(k.from) <= here));
 }
 
 // Two different spots; the Dice Den only if the purse covers its smallest bet. With Thom's

@@ -263,6 +263,9 @@ function JoinScreen() {
                                                 onClick={() => { saveIntroChoice(!playIntro); setChoice(!playIntro); playSound('click'); }}>
                                                 Intro before a crawl: {playIntro ? 'on' : 'off'}
                                             </button>
+                                            <span aria-hidden="true">·</span>
+                                            {/* The players' wiki (14 Dec), in a tab of its own. */}
+                                            <a className="link-button" href="/wiki/" target="_blank" rel="noopener">Players' wiki</a>
                                         </div>
                                     )}
                                 </section>
@@ -290,6 +293,7 @@ function JoinScreen() {
                                         <i className={`switch${playIntro ? ' on' : ''}`} aria-hidden="true" />
                                     </button>
                                     {continuing && <button className="secondary" onClick={() => { setOptionsOpen(false); setFilm('watch'); }}>Watch the intro</button>}
+                                    <a className="secondary wiki-link" href="/wiki/" target="_blank" rel="noopener">Players' wiki</a>
                                     {continuing && (
                                         <button className={`forget-save${forgetArmed ? ' armed' : ''}`}
                                             onClick={() => {
@@ -1238,6 +1242,9 @@ function GameMenu({ state, myId, start, onClose, musicOff, onMusic, soundsOff, o
                                 <span className="menu-icon"><HeaderIcon kind="save" /></span><span className="menu-label">Save your crawl</span><span className="menu-state">›</span>
                             </button>
                         )}
+                        <a className="menu-row" href="/wiki/" target="_blank" rel="noopener" onClick={onClose}>
+                            <span className="menu-icon" aria-hidden="true">📖</span><span className="menu-label">Players' wiki</span><span className="menu-state">›</span>
+                        </a>
                         {onTune && <button className="menu-row" onClick={onTune}><span className="menu-icon">⚙</span><span className="menu-label">Tuning</span><span className="menu-state" /></button>}
                     </>
                 ) : (
