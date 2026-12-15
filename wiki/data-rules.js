@@ -3,19 +3,17 @@
 // ({ src under /next/, kind: bust | icon | wide | square | ability }), facts ([label, value]), related, spoiler.
 window.WIKI_CATS = [
     { id: 'start', title: 'How to play', icon: '🎲', img: 'textures/table-wide.webp', blurb: 'The rules of 2, 4, 24: rolling, keeping, scoring, hearts, and what to aim for.' },
-    { id: 'moments', title: 'Moments at the table', icon: '✨', img: 'art/devil-sixes.webp', blurb: 'The big moments: perfect hands, the Devil\'s three 6s, dust, sudden death and the callouts.' },
-    { id: 'modes', title: 'Ways to play', icon: '🍻', img: 'art/reactions/cheers.webp', blurb: 'Play with friends at a table of your own, chase the JUGS league, or set out on the Tavern Crawl.' },
+    { id: 'moments', pos: 'center 22%', title: 'Moments at the table', icon: '✨', img: 'art/devil-sixes.webp', blurb: 'The big moments: perfect hands, the Devil\'s three 6s, dust, sudden death and the callouts.' },
     { id: 'crawl', title: 'The Tavern Crawl', icon: '🗺️', img: 'art/ghoul-gourd-outside.webp', blurb: 'The single-player tournament: fifteen fights in three places, with gold, items and events between them.' },
     { id: 'places', title: 'Places', icon: '🏰', img: 'art/yawning-portal.webp', blurb: 'The two taverns and the ship where the crawl is fought.' },
-    { id: 'opponents', title: 'Opponents', icon: '👤', img: 'art/sylvester.webp', blurb: 'All fifteen rivals of the Tavern Crawl, in the order you meet them, with their hearts, their tricks and how to beat them.' },
-    { id: 'abilities', title: 'Abilities', icon: '💥', img: 'art/ability-divine-smite.webp', blurb: 'Every trick your opponents can play on you, what it does, and how to blunt it.' },
-    { id: 'thonics', title: 'Thonics', icon: '🧪', img: 'art/thonics/healing.webp', blurb: 'Thom\'s potions. Bought between fights, kept on your shelf, drunk at the right moment.' },
-    { id: 'elfbars', title: 'Elf Bars', icon: '💨', img: 'art/elfbars/purpleHaze.webp', blurb: 'Magic vapes from Johnny Elf Bar: three puffs each, one puff a fight.' },
-    { id: 'keepsakes', title: 'Keepsakes', icon: '🛡️', img: 'art/keepsakes/bentCopper.webp', blurb: 'Lasting treasures you carry from fight to fight. Five at most.' },
-    { id: 'boons', title: 'Blessings, songs and omens', icon: '🕯️', img: 'art/keepsakes/ladysGrace.webp', blurb: 'Effects that last for your next fight: the Lady\'s blessings, the Bard\'s songs, Kram\'s oath, Yvesil\'s omens, Jorvash\'s refreshments and the hot tub\'s surges.' },
-    { id: 'between', title: 'Between fights', icon: '🚪', img: 'art/thom.webp', blurb: 'The people and places you visit between fights, and the events that find you first.' },
-    { id: 'sea', title: 'The sea', icon: '🌊', img: 'art/salty-swallow-at-sea.webp', blurb: 'Aboard the Salty Swallow the sea die decides the weather every round.' },
-    { id: 'extras', title: 'The game and your device', icon: '📱', img: 'art/intro/town.webp', blurb: 'The start screen, sound and music, the intro film, installing the game, the Hall of Legends and a glossary.' }
+    { id: 'opponents', pos: 'center 18%', title: 'Opponents', icon: '👤', img: 'art/sylvester.webp', blurb: 'All fifteen rivals of the Tavern Crawl, in the order you meet them, with their hearts, their tricks and how to beat them.' },
+    { id: 'abilities', pos: 'center 30%', title: 'Abilities', icon: '💥', img: 'art/ability-divine-smite.webp', blurb: 'Every trick your opponents can play on you, what it does, and how to blunt it.' },
+    { id: 'thonics', size: 'auto 112%', title: 'Thonics', icon: '🧪', img: 'art/thonics/healing.webp', blurb: 'Thom\'s potions. Bought between fights, kept on your shelf, drunk at the right moment.' },
+    { id: 'elfbars', size: 'auto 112%', title: 'Elf Bars', icon: '💨', img: 'art/elfbars/purpleHaze.webp', blurb: 'Magic vapes from Johnny Elf Bar: three puffs each, one puff a fight.' },
+    { id: 'keepsakes', size: 'auto 112%', title: 'Keepsakes', icon: '🛡️', img: 'art/keepsakes/bentCopper.webp', blurb: 'Lasting treasures you carry from fight to fight. Five at most.' },
+    { id: 'boons', size: 'auto 112%', title: 'Blessings, songs and omens', icon: '🕯️', img: 'art/keepsakes/ladysGrace.webp', blurb: 'Effects that last for your next fight: the Lady\'s blessings, the Bard\'s songs, Kram\'s oath, Yvesil\'s omens, Jorvash\'s refreshments and the hot tub\'s surges.' },
+    { id: 'between', pos: 'center 15%', title: 'Between fights', icon: '🚪', img: 'art/thom.webp', blurb: 'The people and places you visit between fights, and the events that find you first.' },
+    { id: 'sea', title: 'The sea', icon: '🌊', img: 'art/salty-swallow-at-sea.webp', blurb: 'Aboard the Salty Swallow the sea die decides the weather every round.' }
 ];
 
 window.WIKI = (window.WIKI || []).concat([
@@ -118,8 +116,8 @@ window.WIKI = (window.WIKI || []).concat([
 <h2>The plaque under Roll</h2>
 <p>A slim plaque under the Roll button says what's in force this round, such as a cursed round. Tap it for a full explanation.</p>
 <h2>The header</h2>
-<p>Back, music and sound. On a phone they fold into a menu (☰) that also holds <em>Save your crawl</em>. See [[sound-and-music]] and [[saving]].</p>`,
-        related: ['how-to-play', 'sound-and-music', 'saving']
+<p>Back, music and sound. On a phone they fold into a menu (☰) that also holds <em>Save your crawl</em>. See [[saving]].</p>`,
+        related: ['how-to-play', 'saving']
     },
     {
         id: 'tips', cat: 'start', title: 'Tips for new players',
@@ -234,7 +232,7 @@ window.WIKI = (window.WIKI || []).concat([
 <tr><td><strong>Dirty 20!</strong></td><td>A hand finishes on exactly 20.</td></tr>
 </table>
 <p>A finished 24 gets the celebration logo instead: see [[perfect-24]]. The Tavern Crawl has no callouts: its moments belong to the opponents.</p>`,
-        related: ['play-with-friends', 'perfect-24']
+        related: ['perfect-24']
     },
     {
         id: 'round-result', cat: 'moments', title: 'The round result',
@@ -243,7 +241,7 @@ window.WIKI = (window.WIKI || []).concat([
         body: `
 <p>When every hand of a round is in, a tally board lays itself on the felt: every player's score, best first, <em>Dust</em> for those who missed, and a cracking heart beside whoever loses one ("−1 ♥"). Under it: "Sudden death" and the tied names, or "No lives lost".</p>
 <p>In the Tavern Crawl a shorter result shows in the middle of the felt: who lost a heart, or that the round was tied, before the next round begins.</p>`,
-        related: ['sudden-death', 'play-with-friends']
+        related: ['sudden-death']
     },
     {
         id: 'slow-motion', cat: 'moments', title: 'Slow motion and the gasp',
@@ -252,82 +250,5 @@ window.WIKI = (window.WIKI || []).concat([
         body: `
 <p>When everything rides on the last throw (it can still make a perfect hand, or it decides whether the hand survives), the dice slow down on their last bounces, with a gasp from the crowd. In a cursed round, the throw that could make a [[perfect-4]] gets the same treatment. A hand hidden from the other side never gets it, so it can't give itself away.</p>`,
         related: ['perfect-24', 'perfect-4']
-    },
-
-    // ================= WAYS TO PLAY =================
-    {
-        id: 'play-with-friends', cat: 'modes', title: 'Play with friends',
-        aka: 'multiplayer table code invite',
-        summary: 'Start a table, share the code or link, and play 2, 4, 24 together, each on your own phone.',
-        img: { src: 'art/reactions/cheers.webp', kind: 'icon' },
-        facts: [['Players', '2 and up'], ['Hearts', '2, 3 or 4 each'], ['Join', 'A table code, or an invite link'], ['League', 'Table [[jugs-league|JUGS]]']],
-        body: `
-<h2>Starting a table</h2>
-<p>On the start screen, open <strong>Play with friends</strong>. Pick your token, then <strong>Start a table</strong>: the game makes a code for it. The hearts button beside it sets how many hearts each player starts with (tap to go 2, 3, 4).</p>
-<p>Share the invite link (it opens the game with your table's code filled in) or just tell your friends the code: they type it in and tap <strong>Join</strong>. Any code works, so a group can agree on its own.</p>
-<h2>At the table</h2>
-<ul>
-<li>The other players sit in a bar of cards under the header (on a big screen, in columns either side of the tray), in turn order, with the player whose turn it is in gold.</li>
-<li>Each card shows the name, hearts and score; a finished score is big, so what there is to beat reads at a glance.</li>
-<li>[[callouts]] burst over nameplates; [[reactions]] let you cheer or mock.</li>
-<li>Each round ends with the [[round-result|tally board]].</li>
-<li>The last player with hearts wins, to the sound of a victory fanfare.</li>
-</ul>
-<h2>Coming and going</h2>
-<ul>
-<li>If you lose connection, the game keeps your seat and rejoins you when you're back.</li>
-<li>A player away for two minutes leaves the table ("Away" shows in their score's place meanwhile).</li>
-<li>Someone joining a game already under way is seated for the <strong>next game</strong>.</li>
-</ul>
-<h2>Your dice</h2>
-<p>Beaten a Tavern Crawl opponent? You may throw their painted dice at any table: see [[your-dice]].</p>`,
-        related: ['jugs-league', 'reactions', 'callouts', 'your-dice', 'tokens']
-    },
-    {
-        id: 'jugs-league', cat: 'modes', title: 'The JUGS league',
-        summary: 'Every finished game at table code JUGS counts towards a league of wins.',
-        glyph: '🏆',
-        body: `
-<p>Play at table code <strong>JUGS</strong> and every finished game (two players or more) is recorded by player name: games played and games won. The table shows on the game-over screen and in the <a href="#/hall-of-legends">Hall of Legends</a>, most wins first, then fewest games.</p>
-<div class="note"><strong>Tip:</strong> use the same name every time (capitals don't matter), or your wins are split between names.</div>`,
-        related: ['play-with-friends', 'hall-of-legends']
-    },
-    {
-        id: 'reactions', cat: 'modes', title: 'Reactions',
-        summary: 'Five painted coins to throw at your friends: Cheers, Ha!, Ooh, Smug and Woe.',
-        img: { src: 'art/reactions/ha.webp', kind: 'icon' },
-        body: `
-<p>At a friends' table a row of wooden coins sits where the Roll button is when it isn't your turn. Tap one and it pops out of your nameplate on everyone's screen.</p>
-<div class="gallery">
-{{img:art/reactions/cheers.webp|Cheers 🍻}}{{img:art/reactions/ha.webp|Ha! 🃏}}{{img:art/reactions/ooh.webp|Ooh 😮}}{{img:art/reactions/smug.webp|Smug 😏}}{{img:art/reactions/woe.webp|Woe 💔}}
-</div>`,
-        related: ['play-with-friends']
-    },
-    {
-        id: 'tokens', cat: 'modes', title: 'Tokens',
-        summary: 'The painted icon that stands for you at a friends\' table.',
-        img: { src: 'art/keepsakes/kram.webp', kind: 'icon' }, caption: 'The Sign of Kram',
-        body: `
-<p>Before joining a table, pick one of seven painted item icons as <strong>your token at the table</strong>. It shows on your card and chip.</p>
-<div class="gallery">
-{{img:art/keepsakes/marthasMask.webp|Martha's Mask}}{{img:art/keepsakes/loadedDie.webp|Loaded Die}}{{img:art/keepsakes/brodorsSunglasses.webp|Brodor's Sunglasses}}{{img:art/keepsakes/bentCopper.webp|Shield of Fuckery}}{{img:art/thonics/healing.webp|Healing Thonic}}{{img:art/elfbars/purpleHaze.webp|Purple Haze}}{{img:art/keepsakes/kram.webp|Sign of Kram}}
-</div>`,
-        related: ['play-with-friends', 'your-dice']
-    },
-    {
-        id: 'your-dice', cat: 'modes', title: 'Your dice',
-        aka: 'dice sets painted',
-        summary: 'Beat a Tavern Crawl opponent and you may throw their painted dice, at any table.',
-        img: { src: 'textures/dice/jaguar.webp', kind: 'wide' },
-        body: `
-<p>Every opponent from Frak on throws a painted set of their own. Once you have beaten an opponent in any Tavern Crawl, their set is yours to use: open <strong>Play with friends</strong> on the start screen and tap <em>Your dice</em>. Sets you haven't earned show as "???". The plain set is <em>Ivory</em>. Your choice is used on your turns, at every table, crawl included.</p>
-<p>Wins are remembered by your player name, so use the same one on every device.</p>
-<h2>Some of the sets</h2>
-{{sheet:frak|Frak's: green with violet pips and yellow 6s}}
-{{sheet:danhausen|Danhausen's: purple}}
-{{sheet:duke|Duke Morrigan's: red with gold pips}}
-{{sheet:martha|Martha's: mother-of-pearl}}
-<p>The rest are shown on each opponent's page.</p>`,
-        related: ['play-with-friends', 'opponents-list']
     }
 ]);

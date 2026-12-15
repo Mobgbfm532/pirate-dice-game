@@ -96,7 +96,7 @@ a.redacted { text-decoration: none; background: #120c08; border: 1px dashed #5c4
 .cat-tile {
     position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; min-height: 120px;
     padding: 12px 14px; border-radius: 12px; text-decoration: none; color: var(--parch);
-    background: linear-gradient(180deg, rgba(27, 18, 12, 0.15), rgba(27, 18, 12, 0.92) 75%), var(--tile, none) center / cover, var(--wood-2);
+    background: linear-gradient(180deg, rgba(27, 18, 12, 0.15), rgba(27, 18, 12, 0.92) 75%), var(--tile, none) var(--tile-pos, center) / var(--tile-size, cover) no-repeat, var(--wood-2);
     border: 1px solid var(--brass-lo); transition: transform 0.15s, border-color 0.15s;
 }
 .cat-tile:hover { transform: translateY(-2px); border-color: var(--brass-hi); }

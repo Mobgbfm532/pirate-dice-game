@@ -145,7 +145,7 @@
     function home() {
         const cats = CATS.map(c => {
             const n = entries.filter(e => e.cat === c.id).length;
-            return `<a class="cat-tile" href="#/cat/${c.id}"${c.img ? ` style="--tile:url('${ART}${c.img}')"` : ''}><span class="cat-icon">${c.icon || ''}</span><strong>${esc(c.title)}</strong><small>${n} ${n === 1 ? 'page' : 'pages'}</small></a>`;
+            return `<a class="cat-tile" href="#/cat/${c.id}"${c.img ? ` style="--tile:url('${ART}${c.img}');--tile-pos:${c.pos || 'center'};--tile-size:${c.size || 'cover'}"` : ''}><span class="cat-icon">${c.icon || ''}</span><strong>${esc(c.title)}</strong><small>${n} ${n === 1 ? 'page' : 'pages'}</small></a>`;
         }).join('');
         const start = ['how-to-play', 'scoring', 'tavern-crawl', 'play-with-friends', 'tips'].filter(id => byId[id]).map(id => card(byId[id])).join('');
         return `<section class="hero" style="--hero:url('${ART}art/tavern.webp')">

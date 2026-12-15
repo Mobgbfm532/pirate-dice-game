@@ -25,7 +25,7 @@ window.WIKI = (window.WIKI || []).concat([
 <li>Effects for the next fight: [[boons|blessings, songs and omens]].</li>
 </ul>
 <h2>The score</h2>
-<p>A run is scored in points: opponents beaten, hearts spared, perfect hands, how far you got and the gold left over. The best runs go up in the [[hall-of-legends]]. See [[points]].</p>
+<p>A run is scored in points: opponents beaten, hearts spared, perfect hands, how far you got and the gold left over. The best runs go up in the Hall of Legends. See [[points]].</p>
 <div class="note"><strong>The crawl saves itself.</strong> Leave whenever you like: <em>Continue</em> on the start screen brings you back. See [[saving]].</div>`,
         list: ['fights', 'opponent-abilities', 'gold', 'points', 'between-fights', 'saving', 'opponents-list']
     },
@@ -137,8 +137,8 @@ window.WIKI = (window.WIKI || []).concat([
 <tr><td>A run that ends: how far you got</td><td>25 × the place of the opponent who beat you</td></tr>
 <tr><td>Gold left at the end</td><td>1 a gold piece</td></tr>
 </table>
-<p>Beating everyone adds up to 12,000 points for the fights alone, plus 2,000 for the title, so a finished crawl tops any that fell. The run-over screen shows every part of your score. Your best run, and your average from two runs on, go up in the [[hall-of-legends]].</p>`,
-        related: ['hall-of-legends', 'gold']
+<p>Beating everyone adds up to 12,000 points for the fights alone, plus 2,000 for the title, so a finished crawl tops any that fell. The run-over screen shows every part of your score. Your best run, and your average from two runs on, go up in the Hall of Legends.</p>`,
+        related: ['gold']
     },
     {
         id: 'between-fights', cat: 'crawl', title: 'Between fights',
@@ -181,7 +181,7 @@ window.WIKI = (window.WIKI || []).concat([
 <h2>No second chances</h2>
 <p>A save can be opened once, and the save in a fight moves on with each round. Leaving to dodge a bad round doesn't undo it, and a lost fight can't be replayed.</p>
 <div class="note warn"><strong>One device:</strong> the save lives in the browser you played on. Clearing your browser's data, or playing in a private window, loses it.</div>`,
-        related: ['tavern-crawl', 'start-screen']
+        related: ['tavern-crawl']
     },
     {
         id: 'fight-summary', cat: 'crawl', title: 'The fight summary and the run-over screen',
