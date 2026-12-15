@@ -9,28 +9,25 @@
         // ================= BETWEEN FIGHTS: SPOTS =================
         sp({
             id: 'thom', title: 'Thom', aka: 'thom\'s thonics shop cart',
-            summary: '"Vim, vigour, vitality!" The travelling potion-seller, with Thonics on his cart and keepsakes on his back shelf.',
+            summary: 'The travelling potion-seller, with Thonics on his cart and keepsakes on his back shelf.',
             img: bust('thom.webp'),
             facts: [['A spot at', 'Every place (aboard, as a stowaway)'], ['Sells', '[[thonics-guide|Thonics]] and [[keepsakes-guide|keepsakes]]'], ['Always there', 'After Frak; with the [[loyalty-card]]']],
             body: `
-<p>Thom greets you "Vim, vigour, vitality!" on your first visit of a run, and "What ya havin'?" after that. His cart has three Thonics: a [[healing]] every time, and two others at random. On his <strong>back shelf</strong> sit two keepsakes you don't own yet.</p>
+<p>His cart has three Thonics: a [[healing]] every time, and two others at random. On his <strong>back shelf</strong> sit two keepsakes you don't own yet.</p>
 <ul><li>Tap a bottle to buy it; with a full shelf you'll be asked which bottle to swap.</li>
 <li>The 👁 <em>Items</em> button sets his scene aside to show your strip, so you can check what you're carrying.</li>
 <li>With five keepsakes, his back shelf sells as a swap.</li>
 <li>Thom's cart is always one of the two spots after you beat Frak, and at least once early at the Yawning Portal.</li></ul>
 <h2>Aboard</h2>
-<p>Thom stows away on the Salty Swallow, with a line for each fight:</p>
-<blockquote>Vim, vigour, vitality! ...and keep your voice down. I'm not on the manifest.</blockquote>
-<blockquote>There's my number one customer!</blockquote>
-<blockquote>You're putting my kid through Dwemercore!</blockquote>`,
-            related: ['thonics-guide', 'keepsakes-guide', 'prices', 'loyalty-card']
+<p>Thom stows away on the Salty Swallow, so his cart is there too.</p>`,
+            related: ['thonics-guide', 'keepsakes-guide', 'loyalty-card']
         }),
         sp({
             id: 'shrine', title: 'The Shrine to the Lady', aka: 'shrine candle lady blessing',
             summary: 'Light a candle for the Lady, goddess of sailors, and receive a blessing.',
             img: { src: 'art/shrine.webp', kind: 'square' },
-            facts: [['A spot at', 'Every place'], ['A candle', '10 (rising)'], ['Blessings', '[[ladys-favour]] or [[ladys-grace]]']],
-            body: `<p>Candles for the Lady, who keeps sailors safe. Light one and she grants a blessing at random: her <strong>Favour</strong> (an extra heart for your next fight) or her <strong>Grace</strong> (the next time you'd lose a heart to dust, she saves you). She doesn't speak.</p>
+            facts: [['A spot at', 'Every place'], ['Blessings', '[[ladys-favour]] or [[ladys-grace]]']],
+            body: `<p>Candles for the Lady, who keeps sailors safe. Light one and she grants a blessing at random: her <strong>Favour</strong> (an extra heart for your next fight) or her <strong>Grace</strong> (the next time you'd lose a heart to dust, she saves you).</p>
 <p>Aboard the Salty Swallow her statue stands below decks.</p>
 {{img:art/shrine-ship.webp|The Lady's shrine aboard the Salty Swallow.}}`,
             related: ['ladys-favour', 'ladys-grace']
@@ -39,33 +36,33 @@
             id: 'hot-tub', title: 'Wild Magic Hot Tub', aka: 'soak',
             summary: 'Bubbling, glowing, faintly humming. Soak at your own risk.',
             img: { src: 'art/hot-tub.webp', kind: 'wide' },
-            facts: [['A spot at', '[[ghoul-and-gourd]] only'], ['A soak', '5 (rising)'], ['Good outcome', '3 in 4']],
+            facts: [['A spot at', '[[ghoul-and-gourd]] only'], ['Good outcome', '3 in 4']],
             body: `<blockquote>Climb in, and the wild magic surges: most likely one of your dice is blessed for the next fight. Most likely.</blockquote>
-<p>A soak picks one of six [[hot-tub-surges|surges]]. A good one gets "*bubble bubble* ✨"; a bad one, "*glorp*". On average a soak helps, and it's cheap.</p>`,
+<p>A soak picks one of six [[hot-tub-surges|surges]]. A good one gets "*bubble bubble* ✨"; a bad one, "*glorp*". On average a soak helps.</p>`,
             related: ['hot-tub-surges']
         }),
         sp({
-            id: 'johnny-elf-bar', title: 'Johnny Elf Bar', aka: 'elf kid urchin',
-            summary: '"Psst! Wanna touch the sky?" One of Frak\'s street urchins, selling magic vapes.',
+            id: 'johnny-elf-bar', title: 'Johnny Elf Bar', aka: 'elf kid',
+            summary: 'Sells magic vapes, the Elf Bars.',
             img: bust('elf-kid.webp'),
             facts: [['A spot at', '[[ghoul-and-gourd]], [[yawning-portal]]'], ['Sells', '[[elf-bars-guide|Elf Bars]]']],
-            body: `<p>Johnny sells the four [[elf-bars-guide|Elf Bars]]: [[purple-haze]], [[cotton-candy-cloud]], [[lemon-levitation]] and [[watermelon-hindsight]]. Each sits on your shelf with three puffs, one a fight. "Nice one! You'll be back." He stays ashore when the ship sails.</p>`,
-            related: ['elf-bars-guide', 'frak']
+            body: `<p>Johnny sells the four [[elf-bars-guide|Elf Bars]]: [[purple-haze]], [[cotton-candy-cloud]], [[lemon-levitation]] and [[watermelon-hindsight]]. Each sits on your shelf with three puffs, one a fight. He stays ashore when the ship sails.</p>`,
+            related: ['elf-bars-guide']
         }),
         sp({
             id: 'bard', title: 'The Bard', spoiler: 'portal',
-            summary: '"A song for your next fight, friend?" The Yawning Portal\'s minstrel.',
+            summary: 'The Yawning Portal\'s minstrel: a song for your next fight.',
             img: bust('bard.webp'),
-            facts: [['A spot at', '[[yawning-portal]] only'], ['A song', '12 (rising)'], ['Songs', '[[cutting-words]], [[inspiring-song]]']],
-            body: `<p>Pay the Bard, and one of two songs goes with you to your next fight: [[cutting-words]] (your opponent's first valid hand scores 3 less) or [[inspiring-song]] (throw your first throw of the fight again). "Go! Let them hear it!"</p>`,
+            facts: [['A spot at', '[[yawning-portal]] only'], ['Songs', '[[cutting-words]], [[inspiring-song]]']],
+            body: `<p>Pay the Bard, and one of two songs goes with you to your next fight: [[cutting-words]] (your opponent's first valid hand scores 3 less) or [[inspiring-song]] (throw your first throw of the fight again).</p>`,
             related: ['cutting-words', 'inspiring-song']
         }),
         sp({
             id: 'yvesil', title: 'Yvesil', spoiler: 'ship',
-            summary: 'Oracle of the Salty Swallow. "Shall I read your next fight?"',
+            summary: 'Oracle of the Salty Swallow: an omen for your next fight.',
             img: bust('yvesil.webp'),
-            facts: [['A spot at', '[[salty-swallow]]'], ['An omen', '16 (rising)'], ['Good omens', 'About 2 in 3']],
-            body: `<p>A half-orc druid of the sea, her staff glowing. Cross her palm and she reads your next fight. It may not be what you want to hear: "The sea smiles on you." or "Ah. I am sorry."</p>
+            facts: [['A spot at', '[[salty-swallow]]'], ['Good omens', 'About 2 in 3']],
+            body: `<p>Pay Yvesil and she reads your next fight. It may not be what you want to hear: about 2 omens in 3 are good.</p>
 <table><tr><th>Omen</th><th></th><th>Next fight</th></tr>
 <tr><td>[[fair-winds]]</td><td>good</td><td>Your 1s roll again on each round's first throw</td></tr>
 <tr><td>[[following-sea]]</td><td>good</td><td>Your first dust scores as it lies</td></tr>
@@ -75,10 +72,10 @@
         }),
         sp({
             id: 'jorvash', title: 'Jorvash', spoiler: 'ship',
-            summary: 'Manservant of the Salty Swallow. "Something to fortify you?"',
+            summary: 'Manservant of the Salty Swallow: a refreshment for your next fight.',
             img: bust('jorvash.webp'),
-            facts: [['A spot at', '[[salty-swallow]]'], ['A refreshment', '16 (rising)'], ['Serves', '[[notaro-red]], [[ebon-shield]]']],
-            body: `<p>An old, upper-class manservant who knows a thing or two about [[aed|a certain sorcerer]]. He offers one of two refreshments for your next fight: [[notaro-red]] (your first valid hand scores 2 more) or the [[ebon-shield|Water of the Ebon Shield]] (the sea can't touch you). "Very good."</p>`,
+            facts: [['A spot at', '[[salty-swallow]]'], ['Serves', '[[notaro-red]], [[ebon-shield]]']],
+            body: `<p>Jorvash offers one of two refreshments for your next fight: [[notaro-red]] (your first valid hand scores 2 more) or the [[ebon-shield|Water of the Ebon Shield]] (the sea can't touch you).</p>`,
             related: ['notaro-red', 'ebon-shield']
         }),
         sp({
@@ -86,49 +83,47 @@
             summary: 'Master of the Salty Swallow, who meets you on the quay.',
             img: bust('bren.webp'),
             facts: [['Where', 'The quay, before the ship sails'], ['Keepsake', '[[brens-compass]]']],
-            body: `<blockquote>I suppose you'd be the one causing all the trouble? Word has reached our ears of your skill.</blockquote>
-<blockquote>Welcome aboard the Salty Swallow. Out there, we'll make an honest player of you.</blockquote>
-<p>Bren explains the [[sea-die]] before you <em>Climb aboard</em>. Then the bell rings twice, the lines are cast off, and the Salty Swallow sets sail.</p>`,
+            body: `<p>Bren explains the [[sea-die]] before you <em>Climb aboard</em>. Then the bell rings twice, the lines are cast off, and the Salty Swallow sets sail.</p>`,
             related: ['salty-swallow', 'sea-die']
         }),
 
         // ================= BETWEEN FIGHTS: EVENTS =================
         sp({
             id: 'thief', title: 'The thief', aka: 'pickpocket stop thief',
-            summary: '"Finders keepers!" A hand in your purse. Roll a 4 or more to spot them.',
+            summary: 'A hand in your purse. Roll a 4 or more to spot them.',
             img: bust('pickpocket.webp'),
             facts: [['Where', 'Ashore, between fights'], ['How often', 'About 1 walk in 4'], ['Never', 'Before Danhausen is beaten; aboard'], ['At most', 'Twice in a place'], ['Catch', 'Roll 4, 5 or 6']],
-            body: `<p>The thief is making off with half your purse. Roll one die: a 4, 5 or 6 and you spot them ("Alright, alright! Have it back!"); anything lower and they slip away with it ("Too slow!").</p>
+            body: `<p>The thief is making off with half your purse. Roll one die: a 4, 5 or 6 and you spot them and keep your gold; anything lower and they slip away with it.</p>
 <div class="note"><strong>Tip:</strong> a big purse is a big target. Spend gold you don't need before the walk, and remember that interest rewards saving: it's a balance.</div>`,
             related: ['gold', 'between-fights']
         }),
         sp({
             id: 'hooded-stranger', title: 'The Hooded Stranger', aka: 'stranger',
-            summary: '"I have something for you… for a price." A keepsake, paid for with a heart.',
+            summary: 'A keepsake, paid for with a heart.',
             img: bust('stranger.webp'),
             facts: [['Where', 'Ashore, between fights'], ['How often', '1 walk in 5 (when no thief)'], ['Offers', 'One of two keepsakes'], ['Price', 'The next fight on 2 hearts']],
-            body: `<p>The Stranger shows you two keepsakes you don't have. Take one and you start your next fight a heart short ("A fine choice. Mind your heart."), or turn him down ("Another time, then."). He doesn't come when your pockets are full.</p>
+            body: `<p>The Stranger shows you two keepsakes you don't have. Take one and you start your next fight a heart short, or turn him down. He doesn't come when your pockets are full.</p>
 <p>A [[ladys-favour]] makes up the lost heart. A free [[shield-of-fuckery]] is worth a heart in one fight.</p>`,
             related: ['keepsakes-guide']
         }),
         sp({
             id: 'darren', title: 'Darren Snakehands', aka: 'barman snakes',
-            summary: '"Whoa! Mind the snakes!" The Ghoul and Gourd\'s barman, whose arms are snakes.',
+            summary: 'The Ghoul and Gourd\'s barman. A roll of the die: a smashed Thonic, a free one, or a free one and gold.',
             img: bust('darren.webp'),
             facts: [['Where', '[[ghoul-and-gourd]]'], ['How often', 'About 15% of walks with no thief or stranger']],
             body: `<p>Darren's snake-arms knock into you. Roll one die:</p>
 <table><tr><th>Roll</th><th>What happens</th></tr>
-<tr><td>{{dice:1}} {{dice:2}}</td><td>A Thonic on your shelf smashes. "Oops. That one was yours…" (An empty shelf: you pay 2 for the glass.)</td></tr>
-<tr><td>{{dice:3}} {{dice:4}}</td><td>"Sorry, friend. Have this on the house." A free Thonic.</td></tr>
-<tr><td>{{dice:5}} {{dice:6}}</td><td>"The lads caught the lot! Here, for your trouble." A Thonic and 5 gold. (A full shelf: 3 gold instead.)</td></tr></table>`,
+<tr><td>{{dice:1}} {{dice:2}}</td><td>A Thonic on your shelf smashes. (An empty shelf: you pay 2 for the glass.)</td></tr>
+<tr><td>{{dice:3}} {{dice:4}}</td><td>A free Thonic.</td></tr>
+<tr><td>{{dice:5}} {{dice:6}}</td><td>A Thonic and 5 gold. (A full shelf: 3 gold instead.)</td></tr></table>`,
             related: ['thonics-guide']
         }),
         sp({
             id: 'cult-of-kram', title: 'The Cult of Kram', spoiler: 'portal', aka: 'kram',
-            summary: '"Swear fealty to Kram, and no ugly 1 shall trouble you." Kram abhors all ugly things.',
+            summary: 'Swear fealty to Kram, and no 1s for two fights.',
             img: bust('kram.webp'),
             facts: [['Where', '[[yawning-portal]]'], ['How often', 'About 15% of walks with no thief or stranger'], ['Offer', '[[sworn-to-kram]]']],
-            body: `<p>Two hooded cultists step out of the crowd. Swear fealty (it's free) and your dice never land on 1 for your next two fights, but while you wear Kram's emblem every price is 10% higher. Refuse, and "Kram will remember this."</p>
+            body: `<p>Two hooded cultists step out of the crowd. Swear fealty (it's free) and your dice never land on 1 for your next two fights. Or refuse.</p>
 <p>Kram's sign turns up again, much later.</p>`,
             related: ['sworn-to-kram', 'klarg']
         }),

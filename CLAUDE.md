@@ -1068,7 +1068,7 @@ https://claude.ai/code/artifact/62ce683b-44ba-43a1-b71b-9dbe3b33d094
 
   **Since 30 Oct (the user's calls):** at most `maxKeepsakes` (5) carried (`pocketsFull`: since 17 Nov, the user's, Thom's back shelf still sells, as a swap: "Swap · 12 gold", then which of yours to leave behind, `buyKeepsake(id, giveUp)`, `.swap-pick`; the Stranger stays away); the Shield and the Loaded Die are only
   offered from the Yawning Portal on (`from` on each keepsake, `unownedKeepsakes`; **since 24 Nov, the user's, every keepsake is on
-  offer from the start**, `BALANCE.keepsakesFromStart`, the `from` places kept); a boss's keepsake
+  offer from the start**, `BALANCE.keepsakesFromStart`, the `from` places kept; but for Bren's Compass, aboard only, `onlyFrom`, 15 Dec, the user's); a boss's keepsake
   is no longer automatic: the invitation offers it to take or leave (`claimDrop`, `interlude.claim`
   'open'/'took'/'refused', `run.refusedDrops` saved with the run), and with full pockets taking
   it means choosing one of yours to leave behind. The three new ones have the user's paintings (`art/keepsake-<id>.jpg`, same folder); prices are first guesses, not yet simulated.

@@ -27,7 +27,7 @@ window.WIKI = (window.WIKI || []).concat([
 <h2>The score</h2>
 <p>A run is scored in points: opponents beaten, hearts spared, perfect hands, how far you got and the gold left over. The best runs go up in the [[hall-of-legends]]. See [[points]].</p>
 <div class="note"><strong>The crawl saves itself.</strong> Leave whenever you like: <em>Continue</em> on the start screen brings you back. See [[saving]].</div>`,
-        list: ['fights', 'opponent-abilities', 'gold', 'prices', 'points', 'between-fights', 'saving', 'opponents-list']
+        list: ['fights', 'opponent-abilities', 'gold', 'points', 'between-fights', 'saving', 'opponents-list']
     },
     {
         id: 'fights', cat: 'crawl', title: 'Fights and rounds',
@@ -118,51 +118,10 @@ window.WIKI = (window.WIKI || []).concat([
 <li>With a [[misers-purse]]: 1 more for every 5 in your purse.</li>
 </ul>
 <h2>Gold between fights</h2>
-<p>The [[thief]] can take half your purse (unless you spot them); [[darren]] might hand you a little; the rest goes on [[prices|what you buy]].</p>
+<p>The [[thief]] can take half your purse (unless you spot them); [[darren]] might hand you a little; the rest is yours to spend.</p>
 <h2>Gold at the end</h2>
 <p>Gold left when a run ends counts 1 point a piece. A perfect 24 pays no gold, but it heals and scores 50 points.</p>`,
-        related: ['prices', 'points', 'misers-purse', 'thief']
-    },
-    {
-        id: 'prices', cat: 'crawl', title: 'Prices',
-        summary: 'What things cost, why the same thing costs more the second time, and why everything is dearer further on.',
-        img: { src: 'art/thom.webp', kind: 'bust' }, caption: 'Thom, whose prices you\'ll learn by heart.',
-        body: `
-<h2>Three rules</h2>
-<ol>
-<li><strong>Each place is dearer.</strong> Prices are ×1 at the [[ghoul-and-gourd|Ghoul and Gourd]], ×1.5 at the [[yawning-portal|Yawning Portal]] and ×2 aboard the [[salty-swallow|Salty Swallow]]. Between fights, the price is the next fight's place.</li>
-<li><strong>Buying again costs more.</strong> Each Thonic or Elf Bar of a kind, each candle, each soak, each song, omen or refreshment costs half its first price more than the last one did: ×1, ×1.5, ×2... (Keepsakes are bought once.)</li>
-<li><strong>An oath.</strong> While you are [[sworn-to-kram]], every price is 10% higher.</li>
-</ol>
-<h2>First prices</h2>
-<div class="table-wrap"><table>
-<tr><th>Item</th><th>Ghoul and Gourd</th><th>Yawning Portal</th><th>Salty Swallow</th></tr>
-<tr><td>[[healing]]</td><td>11</td><td>17</td><td>22</td></tr>
-<tr><td>[[last-gasp]]</td><td>13</td><td>20</td><td>26</td></tr>
-<tr><td>[[fizzy-thomic]]</td><td>2</td><td>3</td><td>4</td></tr>
-<tr><td>[[second-thoughts]]</td><td>3</td><td>5</td><td>6</td></tr>
-<tr><td>[[steady]]</td><td>9</td><td>14</td><td>18</td></tr>
-<tr><td>[[clear-eye]]</td><td>6</td><td>9</td><td>12</td></tr>
-<tr><td>[[purple-haze]]</td><td>12</td><td>18</td><td>(not sold)</td></tr>
-<tr><td>[[cotton-candy-cloud]]</td><td>9</td><td>14</td><td>(not sold)</td></tr>
-<tr><td>[[lemon-levitation]]</td><td>8</td><td>12</td><td>(not sold)</td></tr>
-<tr><td>[[watermelon-hindsight]]</td><td>14</td><td>21</td><td>(not sold)</td></tr>
-<tr><td>A candle at [[shrine|the Shrine]]</td><td>10</td><td>15</td><td>20</td></tr>
-<tr><td>A soak in the [[hot-tub]]</td><td>5</td><td colspan="2">(the Ghoul and Gourd only)</td></tr>
-<tr><td>A song from [[bard|the Bard]]</td><td colspan="2">12 (the Yawning Portal only)</td><td></td></tr>
-<tr><td>An omen ([[yvesil]]) or a refreshment ([[jorvash]])</td><td colspan="2"></td><td>16</td></tr>
-</table></div>
-<h2>Keepsakes</h2>
-<div class="table-wrap"><table>
-<tr><th>Keepsake</th><th>Ghoul and Gourd</th><th>Yawning Portal</th><th>Salty Swallow</th></tr>
-<tr><td>[[shield-of-fuckery]]</td><td>36</td><td>54</td><td>72</td></tr>
-<tr><td>[[velvet-cushion]], [[trap-card]], [[gamblers-charm]], [[gilded-die]]</td><td>20</td><td>30</td><td>40</td></tr>
-<tr><td>[[potion-belt]]</td><td>18</td><td>27</td><td>36</td></tr>
-<tr><td>[[loyalty-card]], [[loaded-die]], [[misers-purse]], [[bottomless-flask]]</td><td>16</td><td>24</td><td>32</td></tr>
-<tr><td>[[brens-compass]]</td><td colspan="2">(sold aboard only)</td><td>30</td></tr>
-</table></div>
-<p>Spots you can't afford aren't offered, and nothing is sold on credit.</p>`,
-        related: ['gold', 'thom', 'keepsakes-guide']
+        related: ['points', 'misers-purse', 'thief']
     },
     {
         id: 'points', cat: 'crawl', title: 'Points',
@@ -171,7 +130,7 @@ window.WIKI = (window.WIKI || []).concat([
         glyph: '★',
         body: `
 <table><tr><th>For</th><th>Points</th></tr>
-<tr><td>Each opponent beaten</td><td>100 × their place in the order (the doorman 100, Frak 200 ... the fifteenth 1,500)</td></tr>
+<tr><td>Each opponent beaten</td><td>100 × their place in the order (the first 100, Frak 200 ... the fifteenth 1,500)</td></tr>
 <tr><td>Each heart left when you win a fight</td><td>25</td></tr>
 <tr><td>Each perfect hand (a 24, or a cursed round's Perfect ...4?)</td><td>50</td></tr>
 <tr><td>Winning the crawl</td><td>2,000</td></tr>
@@ -198,7 +157,7 @@ window.WIKI = (window.WIKI || []).concat([
 </ul>
 <p>Aboard the Salty Swallow there are no events: straight to the spots.</p>
 <h2>3. Make your choice</h2>
-<p>Two spots catch your eye. Go to one, or <em>challenge</em> the next opponent right away. Prices show once you go in. Each place has its own:</p>
+<p>Two spots catch your eye. Go to one, or <em>challenge</em> the next opponent right away. Each place has its own:</p>
 <table><tr><th>Place</th><th>Spots</th></tr>
 <tr><td>The Ghoul and Gourd</td><td>[[thom]], [[shrine]], [[hot-tub]], [[johnny-elf-bar]]</td></tr>
 <tr><td>The Yawning Portal</td><td>[[thom]], [[shrine]], [[bard]], [[johnny-elf-bar]]</td></tr>

@@ -11,9 +11,9 @@
             id: 'ghoul-and-gourd', cat: 'places', title: 'The Ghoul and Gourd',
             summary: 'The tavern where every crawl begins: five fights at the house game, with Martha/Mystery waiting at the end.',
             img: { src: 'art/tavern.webp', kind: 'wide' },
-            facts: [['Fights', '1 to 5'], ['Boss', '[[martha]]'], ['Prices', '×1'], ['Spots', '[[thom]], [[shrine]], [[hot-tub]], [[johnny-elf-bar]]'], ['Events', '[[thief]], [[hooded-stranger]], [[darren]]']],
+            facts: [['Fights', '1 to 5'], ['Boss', '[[martha]]'], ['Spots', '[[thom]], [[shrine]], [[hot-tub]], [[johnny-elf-bar]]'], ['Events', '[[thief]], [[hooded-stranger]], [[darren]]']],
             body: `
-<p>A low, warm tavern of dark beams, firelight and noise. Its doorman lets no one into the tournament who doesn't know the house game, and its high-roller table is run by a crowd of oddballs, each with a trick, and a boss nobody can quite name.</p>
+<p>Where every crawl begins: five opponents, each from the second on with a trick of their own, and a boss at the end.</p>
 <h2>The fights</h2>
 <p>Everyone here plays simply: they keep what most people would keep. That makes this the place to learn, and to build up gold and hearts' worth of keepsakes before the tougher rooms.</p>
 <h2>Between fights</h2>
@@ -25,32 +25,32 @@
         },
         {
             id: 'yawning-portal', cat: 'places', title: 'The Yawning Portal',
-            summary: 'A famous inn built around a glowing well. Five tougher opponents who play their best, and a goblin-mania champion at the end.',
+            summary: 'A famous inn built around a glowing well. Five tougher opponents who play their best, and a boss at the end.',
             img: { src: 'art/yawning-portal.webp', kind: 'wide' },
-            facts: [['Fights', '6 to 10'], ['Boss', '[[brodor]]'], ['Prices', '×1.5'], ['Spots', '[[thom]], [[shrine]], [[bard]], [[johnny-elf-bar]]'], ['Events', '[[thief]], [[hooded-stranger]], [[cult-of-kram]]']],
+            facts: [['Fights', '6 to 10'], ['Boss', '[[brodor]]'], ['Spots', '[[thom]], [[shrine]], [[bard]], [[johnny-elf-bar]]'], ['Events', '[[thief]], [[hooded-stranger]], [[cult-of-kram]]']],
             body: `
-<p>Qualify at the Ghoul and Gourd and you walk across the city at night to the Yawning Portal: through the streets, up to its great doors, and into a hall lit by the well at its heart. "The CAWKs resurface to quench the challenger."</p>
+<p>Qualify at the Ghoul and Gourd and you walk across the city at night to the Yawning Portal: through the streets, up to its great doors, and into a hall lit by the well at its heart. </p>
 {{img:art/portal/front.webp|The doors of the Yawning Portal.}}
 <h2>The fights</h2>
 <p>From here on, opponents play their best: they work out the odds of every keep against the score you've set, or the score you're likely to set. Their abilities wait for the moment that hurts most. Expect closer fights.</p>
 <h2>Between fights</h2>
-<p>Thom, the Shrine and Johnny Elf Bar are here too, joined by the Portal's own [[bard|Bard]]. The [[cult-of-kram|Cult of Kram]] recruits in the crowd. Prices are half as much again as at the Ghoul and Gourd.</p>
+<p>Thom, the Shrine and Johnny Elf Bar are here too, joined by the Portal's own [[bard|Bard]]. The [[cult-of-kram|Cult of Kram]] recruits in the crowd.</p>
 <h2>Leaving</h2>
-<p>Beat the boss and word comes from the docks: the Salty Swallow is soon to set sail, and its crew are some of the finest players in the realm. "The Five Gallon Jugs request your presence."</p>`,
+<p>Beat the boss and word comes from the docks: the Salty Swallow is soon to set sail.</p>`,
             list: ['sylvester', 'vaelin', 'stason', 'ridgeler', 'brodor']
         },
         {
             id: 'salty-swallow', cat: 'places', title: 'The Salty Swallow',
             summary: 'A ship and her crew: the last five fights, played at sea, where the sea die decides the weather every round.',
             img: { src: 'art/salty-swallow-sets-sail.webp', kind: 'wide' },
-            facts: [['Fights', '11 to 15'], ['Final boss', '[[jaguar]]'], ['Prices', '×2'], ['Spots', '[[thom]], [[shrine]], [[jorvash]], [[yvesil]]'], ['Events', 'None aboard'], ['Master', '[[skipper-bren]]']],
+            facts: [['Fights', '11 to 15'], ['Final boss', '[[jaguar]]'], ['Spots', '[[thom]], [[shrine]], [[jorvash]], [[yvesil]]'], ['Events', 'None aboard'], ['Master', '[[skipper-bren]]']],
             body: `
 <p>On the quay, [[skipper-bren|Skipper Bren]] welcomes you aboard. The bell rings twice, the lines are cast off, and the Salty Swallow sets sail.</p>
 {{img:art/salty-swallow-quay.webp|The Salty Swallow at the quay.}}
 <h2>The sea</h2>
 <p>From the second round of every fight aboard, the [[sea-die]] is rolled before anyone throws. Its face, read off the leg's dial, sets the round's weather: [[calm-seas|calm]], [[listing|listing to port or starboard]] (every die one lower or higher), or one of the storms. See [[sea]].</p>
 <h2>Between fights</h2>
-<p>No events aboard: straight to the spots. Thom has stowed away ("keep your voice down, I'm not on the manifest"), the Lady has a shrine below decks, and the ship's own [[jorvash|manservant]] and [[yvesil|oracle]] offer their services. Johnny Elf Bar stays ashore. Prices are double the Ghoul and Gourd's.</p>
+<p>No events aboard: straight to the spots. Thom has stowed away, the Lady has a shrine below decks, and the ship's own [[jorvash|manservant]] and [[yvesil|oracle]] offer their services. Johnny Elf Bar stays ashore.</p>
 {{img:art/salty-swallow-at-sea.webp|The gun deck at sea, where you play.}}`,
             list: ['klarg', 'rokr', 'aed', 'the-hangman', 'jaguar']
         },
@@ -58,41 +58,36 @@
         // ================= OPPONENTS: THE GHOUL AND GOURD =================
         opp({
             id: 'mcgrath', title: 'Sperm McGrath', aka: 'the molar doorman',
-            summary: 'The Ghoul and Gourd\'s doorman. Your first opponent, and your teacher.',
+            summary: 'Your first opponent: no ability, one heart.',
             img: bust('mcgrath.webp'),
             facts: [['Place', '[[ghoul-and-gourd]]'], ['Fight', '1 of 15'], ['Hearts', '1'], ['Ability', 'None'], ['Plays', 'Simply'], ['Win', '10 gold · 100 points']],
             body: `
-<blockquote>Sperm McGrath, the Ghoul and Gourd's doorman, lets no one into the tournament who doesn't know the house game: find a 2, find a 4, then chase 24.</blockquote>
-<p>Big, bald and unimpressed, McGrath stands between you and the tournament. He has no tricks and a single heart: one round decides it. He plays like a teacher, keeping the obvious dice, and throws plain ivory dice.</p>
-<p>Beat him and he waves you in: "Alright then, in you go." Lose to him and he has a word for you on the way out ("Nah, not tonight pal." or "Go take a walk up the street and have a coffee.").</p>
+<p>McGrath has no tricks and a single heart: one round decides it. He plays simply, keeping the obvious dice, and throws plain ivory dice.</p>
 <h2>How to beat him</h2>
 <p>Play the basics: keep your 2 and 4 when they show, chase 6s. A score in the high teens usually does it. Don't dust: with one heart each, a dust hand ends your crawl before it starts.</p>`,
             related: ['how-to-play', 'frak']
         }),
         opp({
             id: 'frak', title: 'Frak',
-            summary: 'A repugnant ne\'er-do-well who reaches into your head and makes you keep a die.',
+            summary: 'Once a fight he makes you keep one of your dice.',
             img: bust('frak.webp'),
             facts: [['Place', '[[ghoul-and-gourd]]'], ['Fight', '2 of 15'], ['Hearts', '2'], ['Ability', '[[mind-whip]] (once a fight)'], ['Plays', 'Simply'], ['Win', '12 gold · 200 points']],
             dice: 'frak', diceLabel: 'Frak\'s dice: green, violet pips, yellow 6s',
             body: `
-<blockquote>Frak, a repugnant ne'er-do-well, slimes into place.</blockquote>
-<p>Cigar smouldering, Frak squelches into his seat. His trick is [[mind-whip]]: once a fight, on your first throw of a hand, he makes you keep one of your dice, chosen at random. He saves it for a throw that's poor already (at least half 1s and 3s), or any throw when the round decides the fight.</p>
+<p>Frak's trick is [[mind-whip]]: once a fight, on your first throw of a hand, he makes you keep one of your dice, chosen at random. He saves it for a throw that's poor already (at least half 1s and 3s), or any throw when the round decides the fight.</p>
 <h2>How to beat him</h2>
 <ul><li>Mind Whip forces one keep, but you can keep more as usual. Take your 2 or 4 alongside it if they're there.</li>
-<li>With two hearts, he's the first fight where a [[healing]] can matter.</li>
-<li>Johnny Elf Bar, one of Frak's street urchins, sells [[elfbars|Elf Bars]] between fights.</li></ul>
+<li>With two hearts, he's the first fight where a [[healing]] can matter.</li></ul>
 <p>After you beat Frak, [[thom|Thom's cart]] is always one of your two spots.</p>`,
-            related: ['mind-whip', 'johnny-elf-bar']
+            related: ['mind-whip']
         }),
         opp({
             id: 'danhausen', title: 'Danhausen',
-            summary: 'Very nice, very evil, and possibly Mayor of Waterdeep. He curses the first two rounds: lowest score wins.',
+            summary: 'He curses the first two rounds: lowest score wins.',
             img: bust('danhausen.webp'),
             facts: [['Place', '[[ghoul-and-gourd]]'], ['Fight', '3 of 15'], ['Hearts', '2'], ['Ability', '[[you-are-cursed]] (rounds 1 and 2)'], ['Plays', 'Simply'], ['Win', '14 gold · 300 points']],
             dice: 'danhausen', diceLabel: 'Danhausen\'s dice: purple',
             body: `
-<blockquote>Danhausen: Very Nice, Very Evil and Mayor of Waterdeep?</blockquote>
 <p>Danhausen's [[you-are-cursed|curse]] turns the game upside down: for the round, the <strong>lowest valid score wins</strong>. He curses the fight's first two rounds. You still need your 2 and 4; dust still loses.</p>
 <h2>How to beat him</h2>
 <ul><li>In a cursed round, keep 1s, not 6s. A 2 and 4 with four 1s is a [[perfect-4]], which wins and heals.</li>
@@ -102,13 +97,12 @@
         }),
         opp({
             id: 'duke-morrigan', title: 'Duke Morrigan',
-            summary: 'Noble, roguish and scion of Avernus. Once a fight his throw comes up three 6s.',
+            summary: 'Once a fight his throw comes up three 6s.',
             img: bust('duke.webp'),
             facts: [['Place', '[[ghoul-and-gourd]]'], ['Fight', '4 of 15'], ['Hearts', '2'], ['Ability', '[[sympathy-for-the-devil]] (once a fight)'], ['Heals on 24', 'Never'], ['Plays', 'Simply'], ['Win', '16 gold · 400 points']],
             dice: 'duke', diceLabel: 'The Duke\'s dice: red with gold pips',
             body: `
-<blockquote>Duke Morrigan, noble, roguish and scion of Avernus.</blockquote>
-<p>The Duke has the Devil on his side. With [[sympathy-for-the-devil]], once he has kept a 2 and a 4 and has three or more dice still to throw, his next throw lands three 6s. He keeps it for when he needs it: always when it makes a Perfect 24, never when you've dusted, and when you've played, only if your score is hard to beat without it.</p>
+<p>With [[sympathy-for-the-devil]], once he has kept a 2 and a 4 and has three or more dice still to throw, his next throw lands three 6s. He keeps it for when he needs it: always when it makes a Perfect 24, never when you've dusted, and when you've played, only if your score is hard to beat without it.</p>
 <p>His 24s never win him a heart back.</p>
 <h2>How to beat him</h2>
 <ul><li>His Devil is worth up to 18 points, so assume he can reach the 20s once a fight.</li>
@@ -118,32 +112,30 @@
         }),
         opp({
             id: 'martha', title: 'Martha/Mystery', aka: 'martha mystery boss',
-            summary: 'The Ghoul and Gourd\'s boss. Martha? Mystery? Who knows? She wears the others\' faces and plays their tricks.',
+            summary: 'The Ghoul and Gourd\'s boss. She wears the others\' faces and plays their tricks.',
             img: bust('martha.webp'),
             facts: [['Place', '[[ghoul-and-gourd]] (boss)'], ['Fight', '5 of 15'], ['Hearts', '3'], ['Ability', '[[disguise-self]] (twice a fight)'], ['Heals on 24', 'Never'], ['Drops', '[[mystery-flavour]]'], ['Win', '18 gold · 500 points']],
             dice: 'martha', diceLabel: 'Martha\'s dice: mother-of-pearl, purple pips',
             gallery: [{ src: 'art/martha-frak.webp', kind: 'bust', caption: 'As Frak' }, { src: 'art/martha-danhausen.webp', kind: 'bust', caption: 'As Danhausen' }, { src: 'art/martha-duke.webp', kind: 'bust', caption: 'As Duke Morrigan' }],
             body: `
-<blockquote>Martha? Mystery? Who knows?</blockquote>
-<p>Wreathed in violet vape smoke, Martha/Mystery is the Ghoul and Gourd's champion. Twice a fight she uses [[disguise-self]]: she holds up the face of [[frak]], [[danhausen]] or [[duke-morrigan]] as a mask, at random, and plays their trick: [[mind-whip]], [[you-are-cursed]] or [[sympathy-for-the-devil]]. Her bust and chip show the face she's wearing.</p>
+<p>Twice a fight Martha/Mystery uses [[disguise-self]]: she holds up the face of [[frak]], [[danhausen]] or [[duke-morrigan]] as a mask, at random, and plays their trick: [[mind-whip]], [[you-are-cursed]] or [[sympathy-for-the-devil]]. Her bust and chip show the face she's wearing.</p>
 <h2>How to beat her</h2>
 <ul><li>You've seen all three tricks already. Watch which face she puts on and play that round accordingly.</li>
 <li>Three hearts, and her 24s never heal her.</li>
 <li>Arrive with a [[healing]], and a [[clear-eye]] if you can afford one.</li></ul>
 <h2>Her reward</h2>
-<p>"You can always come back here for refills, it's not addictive." She presses her own Elf Bar, [[mystery-flavour]], into your hand (yours to take or leave), and a flying snake brings your invitation to the [[yawning-portal|Yawning Portal]].</p>`,
+<p>She offers her own Elf Bar, [[mystery-flavour]] (yours to take or leave), and a flying snake brings your invitation to the [[yawning-portal|Yawning Portal]].</p>`,
             related: ['disguise-self', 'mystery-flavour', 'yawning-portal']
         }),
 
         // ================= OPPONENTS: THE YAWNING PORTAL =================
         opp({
             id: 'sylvester', title: 'Sylvester Stonefist', spoiler: 'portal',
-            summary: 'A Master Monk, if you can imagine that. Just as you finish, he knocks your best die loose.',
+            summary: 'Just as you finish, he knocks your best die loose.',
             img: bust('sylvester.webp'),
             facts: [['Place', '[[yawning-portal]]'], ['Fight', '6 of 15'], ['Hearts', '3'], ['Ability', '[[back-of-the-head]] (once a fight)'], ['Plays', 'His best'], ['Win', '20 gold · 600 points']],
             dice: 'sylvester', diceLabel: 'Sylvester\'s dice: pale granite',
             body: `
-<blockquote>Sylvester Stonefist, a Master Monk – if you can imagine that.</blockquote>
 <p>The Yawning Portal's first opponent, and the first to play his best. His [[back-of-the-head]] lands as you keep your last die on a hand that counts: your best kept die is knocked back onto the felt and you must roll it again before you can keep it. The screen shakes with the punch. He only throws it when it really improves his chances.</p>
 <h2>How to beat him</h2>
 <ul><li>The die he knocks loose is your best one, usually a 6: expect to lose a few points once in the fight.</li>
@@ -153,13 +145,12 @@
         }),
         opp({
             id: 'vaelin', title: 'Vaelin Inkhand', spoiler: 'portal',
-            summary: 'Honourable son of Brazenthrone and unwilling apprentice to Halaster. For a round, the 6s burn on your dice.',
+            summary: 'For a round, the 6s burn on your dice.',
             img: bust('vaelin-inkhand.webp'),
             facts: [['Place', '[[yawning-portal]]'], ['Fight', '7 of 15'], ['Hearts', '3'], ['Ability', '[[inkfire-blast]] (once a fight)'], ['Plays', 'His best'], ['Win', '22 gold · 700 points']],
             dice: 'vaelin', diceLabel: 'Vaelin\'s dice: inky black, bone-white pips',
             body: `
-<blockquote>Vaelin Inkhand, honourable son of Brazenthrone and unwilling apprentice to Halaster.</blockquote>
-<p>Dark flame curls between Vaelin's ink-stained hands. His [[inkfire-blast]] sets a round alight: your dice that land on 6 roll again, so you can't throw a 6 at all. Violet flames lick at the corners of the screen while it lasts.</p>
+<p>Vaelin's [[inkfire-blast]] sets a round alight: your dice that land on 6 roll again, so you can't throw a 6 at all. Violet flames lick at the corners of the screen while it lasts.</p>
 <h2>How to beat him</h2>
 <ul><li>In an Inkfire round, 5s are your best dice. A score around 17-19 is a good result.</li>
 <li>Your [[loaded-die]] still works (its high faces become 4 and 5).</li></ul>`,
@@ -167,13 +158,12 @@
         }),
         opp({
             id: 'stason', title: 'Stason Jatham', spoiler: 'portal',
-            summary: 'Action hero, beekeeper. Twice a fight, every one of his dice rolls twice.',
+            summary: 'Twice a fight, every one of his dice rolls twice.',
             img: bust('stason.webp'),
             facts: [['Place', '[[yawning-portal]]'], ['Fight', '8 of 15'], ['Hearts', '3'], ['Ability', '[[vexing-rapier]] (twice a fight)'], ['Plays', 'His best'], ['Win', '24 gold · 800 points']],
             dice: 'stason', diceLabel: 'Stason\'s dice: filigreed steel',
             body: `
-<blockquote>Stason Jatham, action hero, beekeeper.</blockquote>
-<p>Rapier flashing, Stason gives himself advantage. With [[vexing-rapier]], for one whole turn each of his dice is rolled twice and he keeps the better (a 2 or 4 he needs, else the higher); the losing rolls rise off the table as ghost dice. Going first he always uses it; going second, only if he needs it.</p>
+<p>Stason gives himself advantage. With [[vexing-rapier]], for one whole turn each of his dice is rolled twice and he keeps the better (a 2 or 4 he needs, else the higher); the losing rolls rise off the table as ghost dice. Going first he always uses it; going second, only if he needs it.</p>
 <h2>How to beat him</h2>
 <ul><li>A Vexing Rapier turn usually lands 20 or more. Expect it twice.</li>
 <li>Going first, put up a high score: he'll have to spend his rapier to beat it.</li>
@@ -182,13 +172,12 @@
         }),
         opp({
             id: 'ridgeler', title: 'The Ridgeler', spoiler: 'portal',
-            summary: 'Dragonborn paladin and a War Daddy. If he wins a smiting round, you lose two hearts.',
+            summary: 'If he wins a smiting round, you lose two hearts.',
             img: bust('ridgeler.webp'),
             facts: [['Place', '[[yawning-portal]]'], ['Fight', '9 of 15'], ['Hearts', '3'], ['Ability', '[[divine-smite]] (once a fight)'], ['Plays', 'His best'], ['Win', '26 gold · 900 points']],
             dice: 'ridgeler', diceLabel: 'The Ridgeler\'s dice: silver',
             body: `
-<blockquote>The Ridgeler, dragonborn paladin and a War Daddy.</blockquote>
-<p>His hammer glows with holy light. Once a fight he calls a [[divine-smite]] on a round: if he wins it, you lose <strong>two</strong> hearts, and the hammer comes down with an earth-shattering quake. He uses it when the second heart would count, and always on his last life.</p>
+<p>Once a fight the Ridgeler calls a [[divine-smite]] on a round: if he wins it, you lose <strong>two</strong> hearts, and the hammer comes down with an earth-shattering quake. He uses it when the second heart would count, and always on his last life.</p>
 <h2>How to beat him</h2>
 <ul><li>In a smiting round, play safe: dust or a low score costs two hearts.</li>
 <li>Each heart is caught separately by the [[shield-of-fuckery]], [[ladys-grace]] or [[last-gasp]].</li>
@@ -197,32 +186,29 @@
         }),
         opp({
             id: 'brodor', title: 'Brodor', spoiler: 'portal',
-            summary: 'Goblin-mania champion and the Yawning Portal\'s boss. Wounded, he floods the table with light, heals and takes a heart of yours.',
+            summary: 'The Yawning Portal\'s boss. Wounded, he floods the table with light, heals and takes a heart of yours.',
             img: bust('brodor.webp'),
             facts: [['Place', '[[yawning-portal]] (boss)'], ['Fight', '10 of 15'], ['Hearts', '4'], ['Ability', '[[astral-flood]] (once a fight)'], ['Drops', '[[brodors-sunglasses]]'], ['Win', '28 gold · 1,000 points']],
             dice: 'brodor', diceLabel: 'Brodor\'s dice: plain gold, big black pips',
             body: `
-<blockquote>Brodor, Goblin-mania champion, will send you to the Mezzanine.</blockquote>
-<p>Fists and ribbons, sunglasses, and four hearts. Once he has lost a heart, Brodor's [[astral-flood]] pours aurora light over the whole screen: he heals one heart and takes one of yours. It never takes your last heart, and the Shield catches it.</p>
+<p>Brodor has four hearts. Once he has lost one, his [[astral-flood]] pours aurora light over the whole screen: he heals one heart and takes one of yours. It never takes your last heart, and the Shield catches it.</p>
 <h2>How to beat him</h2>
 <ul><li>Count on him effectively having five hearts and you two and a bit.</li>
 <li>A [[clear-eye]] cancels the flood; the [[shield-of-fuckery]] blocks the stolen heart.</li>
 <li>Bring Healing Thonics.</li></ul>
 <h2>His reward</h2>
-<blockquote>UH-HUH, YEAH! I want you to have these sunglasses. You'll need them when you're soaring high with the griffins! OOH YEAH!</blockquote>
-<p>[[brodors-sunglasses]]: a finished 23 restores a heart. And a flying snake brings word from the docks.</p>`,
+<p>He offers [[brodors-sunglasses]] (yours to take or leave): a finished 23 restores a heart. And a flying snake brings word from the docks.</p>`,
             related: ['astral-flood', 'brodors-sunglasses', 'salty-swallow']
         }),
 
         // ================= OPPONENTS: THE SALTY SWALLOW =================
         opp({
             id: 'klarg', title: 'Klarg', spoiler: 'ship',
-            summary: 'Bugbear paladin and sworn enemy of Kram. His paw snatches the 2 or 4 you need.',
+            summary: 'His paw snatches the 2 or 4 you need.',
             img: bust('klarg.webp'),
             facts: [['Place', '[[salty-swallow]]'], ['Fight', '11 of 15'], ['Hearts', '3'], ['Ability', '[[reach-around]] (twice a fight, three times if you swore to Kram)'], ['Plays', 'His best'], ['Win', '30 gold · 1,100 points']],
             dice: 'klarg', diceLabel: 'Klarg\'s dice: carved wood',
             body: `
-<blockquote>Klarg, bugbear paladin and sworn enemy of Kram.</blockquote>
 <p>The first of the ship's crew. Twice a fight his [[reach-around]] waits for a throw of yours showing a 2 or 4 you still need, and his huge paw sweeps it off the felt. He keeps it: his next turn starts with it already kept, sitting orange on his nameplate meanwhile. At most once a round.</p>
 <p>If you ever swore fealty to the [[cult-of-kram]] in this run, Klarg knows, and reaches around one time more.</p>
 <h2>How to beat him</h2>
@@ -233,12 +219,11 @@
         }),
         opp({
             id: 'rokr', title: 'Røkr', spoiler: 'ship', aka: 'rokr',
-            summary: 'A druid of the stars who charts his own destiny. Twice a fight you keep your dice blind.',
+            summary: 'Twice a fight you keep your dice blind.',
             img: bust('rokr.webp'),
             facts: [['Place', '[[salty-swallow]]'], ['Fight', '12 of 15'], ['Hearts', '3'], ['Ability', '[[starry-form]] (twice a fight)'], ['Plays', 'His best'], ['Win', '32 gold · 1,200 points']],
             dice: 'rokr', diceLabel: 'Røkr\'s dice: ivory with swirling pips',
             body: `
-<blockquote>Røkr, a druid of the stars who charts his own destiny.</blockquote>
 <p>Twice a fight, with [[starry-form]], your dice land hidden under twinkling constellations. You must keep blind, and they show at your next throw.</p>
 <h2>How to beat him</h2>
 <ul><li>Keep just one blind die if you can: it's a gamble either way, so risk as little as possible.</li>
@@ -246,14 +231,13 @@
             related: ['starry-form', 'becalmed']
         }),
         opp({
-            id: 'aed', title: 'Áéd', spoiler: 'ship', aka: 'aed dragon sorcerer',
-            summary: 'Dragon sorcerer of unlimited power. Just ask Jorvash. Six spells a fight bend the dice his way.',
+            id: 'aed', title: 'Áéd', spoiler: 'ship', aka: 'aed',
+            summary: 'Six spells a fight bend the dice his way.',
             img: bust('aed.webp'),
             facts: [['Place', '[[salty-swallow]]'], ['Fight', '13 of 15'], ['Hearts', '3'], ['Ability', '[[unlimited-power]] (six uses a fight)'], ['Plays', 'His best'], ['Win', '34 gold · 1,300 points']],
             dice: 'aed', diceLabel: 'Áéd\'s dice: violet scales',
             body: `
-<blockquote>Áéd, dragon sorcerer of unlimited power. Just ask Jorvash.</blockquote>
-<p>Violet heart, violet wisps. Áéd's [[unlimited-power]] is metamagic: six uses a fight, shown as violet gems on his nameplate, and every one of his four tricks comes out at least once:</p>
+<p>Áéd's [[unlimited-power]] is metamagic: six uses a fight, shown as violet gems on his nameplate, and every one of his four tricks comes out at least once:</p>
 <ul>
 <li><strong>Heightened Dice</strong>: your next throw is at disadvantage. Each die rolls twice and you keep the worse.</li>
 <li><strong>Quickened Dice</strong>: he throws again without keeping a die.</li>
@@ -264,17 +248,16 @@
 <ul><li>Heightened Dice never comes in the first round, and only once a round.</li>
 <li>A [[clear-eye]] cancels one trick (the use is still spent).</li>
 <li>His leg has a [[squall]] on 3.</li></ul>`,
-            related: ['unlimited-power', 'jorvash']
+            related: ['unlimited-power']
         }),
         opp({
             id: 'the-hangman', title: 'The Hangman', spoiler: 'ship',
-            summary: 'He seals your fate with the Ace of Spades, a revolver. A stare that shrinks your score, and a shot on his last heart.',
+            summary: 'A stare that shrinks your score, and a shot on his last heart.',
             img: bust('hangman.webp'),
             facts: [['Place', '[[salty-swallow]]'], ['Fight', '14 of 15'], ['Hearts', '3'], ['Abilities', '[[penitent-stare]] (once), [[ace-of-spades]] (his last heart)'], ['Heals on 24', 'Never'], ['Plays', 'His best'], ['Win', '36 gold · 1,400 points']],
             dice: 'hangman', diceLabel: 'The Hangman\'s dice: black wood, a bone-ringed 1',
             body: `
-<blockquote>The Hangman seals your fate with the Ace of Spades.</blockquote>
-<p>The Ace of Spades is no card: it's his revolver. He has two abilities:</p>
+<p>The Hangman has two abilities:</p>
 <ul>
 <li>[[penitent-stare]]: once a fight, after he's lost a heart, at the end of a round he would otherwise lose: your finished hand scores 2 less for every heart you've taken from him. On his last heart he stares whenever he's behind.</li>
 <li>[[ace-of-spades]]: on his last heart he shoots one of his dice into a 6, and his own hand of 18 or more becomes a perfect 24.</li>
@@ -287,12 +270,11 @@
         }),
         opp({
             id: 'jaguar', title: 'Jaguar Cantona', spoiler: 'ship',
-            summary: 'Captain of the Salty Swallow and finest rogue in the realm. The final boss, with three phases.',
+            summary: 'The final boss, with three phases.',
             img: bust('jaguar.webp'),
             facts: [['Place', '[[salty-swallow]] (final boss)'], ['Fight', '15 of 15'], ['Hearts', '4'], ['On 3-4 hearts', '[[smooth-talker]]'], ['On 2', '[[the-cloak]]'], ['On 1', '[[all-in]]'], ['Win', '38 gold · 1,500 points + 2,000 for the crawl']],
             dice: 'jaguar', diceLabel: 'Jaguar\'s dice: gold with rosettes',
             body: `
-<blockquote>Jaguar Cantona, Captain of the Salty Swallow and finest rogue in the realm.</blockquote>
 <p>The last fight of the crawl, with music of its own. Jaguar changes as he loses hearts:</p>
 <ol>
 <li><strong>[[smooth-talker]]</strong> (3 hearts and up): twice a fight, after a round he loses a heart, he demands one of your Thonics as the next round begins and drinks it: a Healing first (it heals him), else a Steady (his dust that round scores as it lies), else any other. Never an Elf Bar. If your shelf is empty, he talks you into scoring 3 less at a round's end, when that saves him.</li>
